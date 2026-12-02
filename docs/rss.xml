@@ -7,11 +7,51 @@
     <language>en</language>
     <atom:link rel="self" href="" type="application/rss+xml" />
     <item>
+      <title>Lightbridge Academy modernizes data engineering on Microsoft Fabric</title>
+      <link>https://www.microsoft.com/en/customers/story/27791-lightbridge-academy-microsoft-fabric</link>
+      <description>Lightbridge Academy moved from fragmented ETL to an integrated governed data platform on Microsoft Fabric to help improve data driven operations.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27791-lightbridge-academy-microsoft-fabric</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Education</category>
+      <category>Microsoft Fabric</category>
+      <category>Power BI</category>
+      <category>Power BI Embedded</category>
+      <category>Microsoft Entra ID</category>
+      <category>Azure Storage</category>
+      <category>Azure Databricks</category>
+      <category>Azure Data Factory</category>
+      <category>Azure SQL Database</category>
+      <category>Microsoft Copilot</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27791_Lightbridge%20Academy%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>LTM scales trusted AI agents to unlock business value with Microsoft Copilot Studio</title>
+      <link>https://www.microsoft.com/en/customers/story/27781-ltm-microsoft-copilot-studio</link>
+      <description>LTM scales trusted agents across HR, sales, customer insight, and revenue operations to turn AI creation into measurable business value.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27781-ltm-microsoft-copilot-studio</guid>
+      <pubDate>Tue, 01 Dec 2026 11:59:59 +0000</pubDate>
+      <category>Professional and Business Services</category>
+      <category>Microsoft Copilot Studio</category>
+      <category>Agents</category>
+      <category>Microsoft 365 Copilot</category>
+      <category>Microsoft Power Platform</category>
+      <category>Dataverse</category>
+      <category>Power Automate</category>
+      <category>Power Apps</category>
+      <category>Power Pages</category>
+      <category>Power BI</category>
+      <category>Microsoft Teams</category>
+      <category>SharePoint</category>
+      <category>GitHub Copilot</category>
+      <category>Azure OpenAI in Foundry Models</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27781_LTM%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Wordsmith AI moves to Azure to ship governed legal AI to enterprises</title>
       <link>https://www.microsoft.com/en/customers/story/27749-wordsmith-ai-azure</link>
       <description>Wordsmith AI rebuilds its legal AI platform on Microsoft Azure, grounding agents in Microsoft 365 context with enterprise-grade governance.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27749-wordsmith-ai-azure</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 11:59:58 +0000</pubDate>
       <category>Professional and Business Services</category>
       <category>Azure</category>
       <category>Azure Container Apps</category>
@@ -62,6 +102,19 @@
       <category>Microsoft Graph</category>
       <category>Microsoft Intune Advanced Analytics</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27763_lululemon%20athletica%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>SIX rolls out Microsoft 365 Copilot to 4,500 users, with 93% active in 30 days</title>
+      <link>https://www.microsoft.com/en/customers/story/27770-six-microsoft-365-copilot</link>
+      <description>SIX brought Microsoft 365 Copilot to its workforce, with 93% of licensed users active within 30 days and clear security and governance rules.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27770-six-microsoft-365-copilot</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Financial Services</category>
+      <category>Microsoft 365 Copilot</category>
+      <category>Microsoft Teams</category>
+      <category>SharePoint</category>
+      <category>Microsoft 365</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27770_SIX%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>Onventis unifies project delivery with Dynamics 365 Project Operations approval agent</title>
@@ -427,7 +480,7 @@
       <link>https://www.microsoft.com/en/customers/story/27683-kyoto-prefecture-microsoft-365-copilot</link>
       <description>Scaling generative AI across Kyoto Prefecture with Microsoft 365 Copilot while developing and testing AI agents with Copilot Studio.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27683-kyoto-prefecture-microsoft-365-copilot</guid>
-      <pubDate>Tue, 01 Dec 2026 11:59:59 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 11:59:57 +0000</pubDate>
       <category>Government</category>
       <category>Microsoft 365 Copilot</category>
       <category>Microsoft 365 E3</category>
@@ -539,49 +592,6 @@
       <category>Excel</category>
       <category>Microsoft Teams</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27627_PFA%20Pension%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>ORTEC uses Microsoft 365 Copilot to turn logistics expertise into faster, trusted decisions</title>
-      <link>https://www.microsoft.com/en/customers/story/27574-ortec-excel</link>
-      <description>ORTEC uses Microsoft 365 Copilot and GitHub Copilot to move from information to faster, trusted decisions, with people in control.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27574-ortec-excel</guid>
-      <pubDate>Thu, 12 Nov 2026 11:59:58 +0000</pubDate>
-      <category>Software, Data and Platforms</category>
-      <category>Excel</category>
-      <category>Microsoft 365 Copilot</category>
-      <category>GitHub</category>
-      <category>Azure</category>
-      <category>Microsoft Teams</category>
-      <category>Microsoft 365 E3</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27574_Ortec%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>MAIRE turns engineering know-how into reusable skills with Copilot in SharePoint</title>
-      <link>https://www.microsoft.com/en/customers/story/27642-maire-microsoft-copilot</link>
-      <description>MAIRE turns engineering know-how into skills in Copilot in SharePoint, so engineers can catch missing information earlier and keep projects moving.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27642-maire-microsoft-copilot</guid>
-      <pubDate>Tue, 17 Nov 2026 11:59:53 +0000</pubDate>
-      <category>Commercial Other Industries</category>
-      <category>Microsoft Copilot</category>
-      <category>SharePoint</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27642_MAIRE%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>SAP Modernizes 100,000+ endpoints with Windows 11 and Microsoft Intune</title>
-      <link>https://www.microsoft.com/en/customers/story/27633-sap-se-windows-11</link>
-      <description>SAP modernized Windows management with Intune and Windows 11, boosting security, avoiding costs, and improving reliability.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27633-sap-se-windows-11</guid>
-      <pubDate>Mon, 16 Nov 2026 11:59:52 +0000</pubDate>
-      <category>Software, Data and Platforms</category>
-      <category>Windows 11</category>
-      <category>Microsoft Intune</category>
-      <category>Hotpatching</category>
-      <category>Microsoft Entra</category>
-      <category>Windows Update</category>
-      <category>Windows Hello</category>
-      <category>Microsoft Copilot</category>
-      <category>Microsoft Intune Suite</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27633_SAP%20SE%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
