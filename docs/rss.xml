@@ -7,6 +7,16 @@
     <language>en</language>
     <atom:link rel="self" href="" type="application/rss+xml" />
     <item>
+      <title>ADNOC uses Copilot to save up to 75,000 hours per month and power its expansion</title>
+      <link>https://www.microsoft.com/en/customers/story/27796-abu-dhabi-national-oil-company-microsoft-copilot</link>
+      <description>Energy firm ADNOC is using Microsoft Copilot to boost employee efficiency, hit daily production targets, and drive its rapid expansion.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27796-abu-dhabi-national-oil-company-microsoft-copilot</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Energy and Resources</category>
+      <category>Microsoft Copilot</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27796_Abu%20Dhabi%20National%20Oil%20Company%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Lightbridge Academy modernizes data engineering on Microsoft Fabric</title>
       <link>https://www.microsoft.com/en/customers/story/27791-lightbridge-academy-microsoft-fabric</link>
       <description>Lightbridge Academy moved from fragmented ETL to an integrated governed data platform on Microsoft Fabric to help improve data driven operations.</description>
@@ -45,6 +55,18 @@
       <category>GitHub Copilot</category>
       <category>Azure OpenAI in Foundry Models</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27781_LTM%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title> Bahnen Monheim cuts punctuality reporting time by 83% with Microsoft Fabric 
+</title>
+      <link>https://www.microsoft.com/en/customers/story/27782-bsm-bahnen-der-stadt-monheim-gmbh-microsoft-fabric</link>
+      <description>Bahnen der Stadt Monheim turns second-accurate bus data into daily punctuality insight with Microsoft Fabric and Power BI.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27782-bsm-bahnen-der-stadt-monheim-gmbh-microsoft-fabric</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Automotive, Mobility, and Transportation</category>
+      <category>Microsoft Fabric</category>
+      <category>Power BI</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27782_BSM%20Bahnen%20der%20Stadt%20Monheim%20GmbH%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>Wordsmith AI moves to Azure to ship governed legal AI to enterprises</title>
@@ -108,7 +130,7 @@
       <link>https://www.microsoft.com/en/customers/story/27770-six-microsoft-365-copilot</link>
       <description>SIX brought Microsoft 365 Copilot to its workforce, with 93% of licensed users active within 30 days and clear security and governance rules.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27770-six-microsoft-365-copilot</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 11:59:59 +0000</pubDate>
       <category>Financial Services</category>
       <category>Microsoft 365 Copilot</category>
       <category>Microsoft Teams</category>
@@ -131,6 +153,25 @@
       <category>Power BI</category>
       <category>Microsoft Copilot Studio</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27641_Onvenits%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Infinite Uptime delivers 100% operator-validated outcomes with PlantOS™ on Azure</title>
+      <link>https://www.microsoft.com/en/customers/story/27722-infinite-uptime-azure-copilot</link>
+      <description>Infinite Uptime boosts equipment availability and throughput, lowers cost per ton, delivers a 99% trust loop rate, and saves 167,837+ downtime hours.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27722-infinite-uptime-azure-copilot</guid>
+      <pubDate>Thu, 03 Dec 2026 11:59:59 +0000</pubDate>
+      <category>Industrials and Manufacturing</category>
+      <category>Azure Copilot</category>
+      <category>Microsoft Fabric</category>
+      <category>Microsoft 365 Copilot</category>
+      <category>Microsoft Copilot Studio</category>
+      <category>Microsoft Teams</category>
+      <category>Microsoft Entra ID</category>
+      <category>Microsoft Purview</category>
+      <category>Foundry Tools</category>
+      <category>PowerPoint</category>
+      <category>Word</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27722_Infinite%20Uptime%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>Softcat modernizes selling with Dynamics 365 Sales and AI agents</title>
@@ -547,51 +588,6 @@
       <category>Windows Hello for Business</category>
       <category>Surface</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27654_Flagstar%20Bank%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Microsoft Research + Insights speeds campaign reporting 5 times with Fabric</title>
-      <link>https://www.microsoft.com/en/customers/story/27589-microsoft-microsoft-fabric</link>
-      <description>Microsoft Research + Insights uses Microsoft Fabric and Azure Databricks to gain market intelligence, cutting campaign reporting from weeks to days.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27589-microsoft-microsoft-fabric</guid>
-      <pubDate>Thu, 12 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Professional and Business Services</category>
-      <category>Microsoft Fabric</category>
-      <category>Azure Databricks</category>
-      <category>OneLake</category>
-      <category>Microsoft Entra ID</category>
-      <category>Azure Data Factory</category>
-      <category>Azure Data Lake Storage</category>
-      <category>Power BI</category>
-      <category>Excel</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27589_Microsoft%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Zensai nearly doubles revenue with Microsoft Fabric</title>
-      <link>https://www.microsoft.com/en/customers/story/27629-zensai-microsoft-fabric</link>
-      <description>Zensai unified fragmented data on Microsoft Fabric, growing revenue and customer retention without growing headcount.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27629-zensai-microsoft-fabric</guid>
-      <pubDate>Thu, 12 Nov 2026 11:59:59 +0000</pubDate>
-      <category>Software, Data and Platforms</category>
-      <category>Microsoft Fabric</category>
-      <category>Azure OpenAI in Foundry Models</category>
-      <category>Microsoft 365</category>
-      <category>Azure Synapse Analytics</category>
-      <category>Microsoft Teams</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27629_Zensai%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title> PFA Pension speeds access to investment data with Microsoft Fabric 
-</title>
-      <link>https://www.microsoft.com/en/customers/story/27627-pfa-pension-microsoft-fabric</link>
-      <description>PFA Pension uses Microsoft Fabric to give investment teams faster access to governed investment data on one simplified platform.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27627-pfa-pension-microsoft-fabric</guid>
-      <pubDate>Wed, 18 Nov 2026 11:59:58 +0000</pubDate>
-      <category>Financial Services</category>
-      <category>Microsoft Fabric</category>
-      <category>Power BI</category>
-      <category>Excel</category>
-      <category>Microsoft Teams</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27627_PFA%20Pension%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
