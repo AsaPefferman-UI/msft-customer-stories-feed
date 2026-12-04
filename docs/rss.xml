@@ -7,11 +7,24 @@
     <language>en</language>
     <atom:link rel="self" href="" type="application/rss+xml" />
     <item>
+      <title> Microsoft transforms its cloud supply chain with Copilot Cowork and Dynamics 365 ERP </title>
+      <link>https://www.microsoft.com/en/customers/story/27804-microsoft-dynamics-erp</link>
+      <description>Microsoft uses Copilot Cowork and Dynamics 365 ERP to accelerate sourcing decisions, improve hardware reuse, and advance supply chain sustainability.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27804-microsoft-dynamics-erp</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Professional and Business Services</category>
+      <category>Dynamics ERP</category>
+      <category>Microsoft 365 Copilot</category>
+      <category>Dynamics 365</category>
+      <category>Excel</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27804_Microsoft%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>ADNOC uses Copilot to save up to 75,000 hours per month and power its expansion</title>
       <link>https://www.microsoft.com/en/customers/story/27796-abu-dhabi-national-oil-company-microsoft-copilot</link>
       <description>Energy firm ADNOC is using Microsoft Copilot to boost employee efficiency, hit daily production targets, and drive its rapid expansion.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27796-abu-dhabi-national-oil-company-microsoft-copilot</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 11:59:59 +0000</pubDate>
       <category>Energy and Resources</category>
       <category>Microsoft Copilot</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27796_Abu%20Dhabi%20National%20Oil%20Company%20Header%20Image" type="image/jpeg" length="0" />
@@ -159,7 +172,7 @@
       <link>https://www.microsoft.com/en/customers/story/27722-infinite-uptime-azure-copilot</link>
       <description>Infinite Uptime boosts equipment availability and throughput, lowers cost per ton, delivers a 99% trust loop rate, and saves 167,837+ downtime hours.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27722-infinite-uptime-azure-copilot</guid>
-      <pubDate>Thu, 03 Dec 2026 11:59:59 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 11:59:58 +0000</pubDate>
       <category>Industrials and Manufacturing</category>
       <category>Azure Copilot</category>
       <category>Microsoft Fabric</category>
@@ -573,21 +586,6 @@
       <category>Microsoft 365 F3</category>
       <category>Windows 365 Cloud PC</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27626_Telefonica%20Deutschland%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Flagstar Bank builds a secure, manageable foundation for AI with Windows 11</title>
-      <link>https://www.microsoft.com/en/customers/story/27654-flagstar-bank-windows-11</link>
-      <description>Flagstar Bank uses Windows 11 to simplify device management, accelerate provisioning, and build a secure foundation for local AI</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27654-flagstar-bank-windows-11</guid>
-      <pubDate>Mon, 16 Nov 2026 11:59:53 +0000</pubDate>
-      <category>Financial Services</category>
-      <category>Windows 11</category>
-      <category>Microsoft Intune</category>
-      <category>Microsoft Entra</category>
-      <category>Windows Autopilot</category>
-      <category>Windows Hello for Business</category>
-      <category>Surface</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27654_Flagstar%20Bank%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
