@@ -30,6 +30,19 @@
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27796_Abu%20Dhabi%20National%20Oil%20Company%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
+      <title> ZMi Holdings powers its Ai Excellence Centre and EverydayAI with Microsoft Copilot </title>
+      <link>https://www.microsoft.com/en/customers/story/27790-zakher-marine-international-inc-microsoft-copilot</link>
+      <description>ZMi Holdings powers its Ai Excellence Centre and EverydayAI with Microsoft Copilot</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27790-zakher-marine-international-inc-microsoft-copilot</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Energy and Resources</category>
+      <category>Microsoft Copilot</category>
+      <category>Microsoft 365</category>
+      <category>Microsoft Viva Learning</category>
+      <category>Microsoft Viva Engage</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27790_Zakher%20Marine%20International%20Inc%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Lightbridge Academy modernizes data engineering on Microsoft Fabric</title>
       <link>https://www.microsoft.com/en/customers/story/27791-lightbridge-academy-microsoft-fabric</link>
       <description>Lightbridge Academy moved from fragmented ETL to an integrated governed data platform on Microsoft Fabric to help improve data driven operations.</description>
@@ -568,24 +581,6 @@
       <category>Microsoft Entra</category>
       <category>Windows Autopilot</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27655_Flagstar%20Bank%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Telefónica Deutschland cuts operating costs by over 90% with Windows 365 Cloud Apps</title>
-      <link>https://www.microsoft.com/en/customers/story/27626-telefonica-deutschland-windows-365</link>
-      <description>Telefónica Deutschland provides controlled retail application access for 13,000 users on unmanaged devices with Windows 365 Cloud Apps.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27626-telefonica-deutschland-windows-365</guid>
-      <pubDate>Fri, 13 Nov 2026 11:59:59 +0000</pubDate>
-      <category>Telecommunications and Media</category>
-      <category>Windows 365</category>
-      <category>Microsoft Edge</category>
-      <category>Microsoft Entra ID</category>
-      <category>Microsoft Entra</category>
-      <category>Microsoft Purview Data Loss Prevention</category>
-      <category>Microsoft Purview</category>
-      <category>Microsoft Intune</category>
-      <category>Microsoft 365 F3</category>
-      <category>Windows 365 Cloud PC</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27626_Telefonica%20Deutschland%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
