@@ -355,6 +355,23 @@
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27656_Orkla%20ASA%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
+      <title> How Genspark reached USD 250 million ARR by bringing Azure AI into the flow of work 
+</title>
+      <link>https://www.microsoft.com/en/customers/story/27601-genspark-azure</link>
+      <description>Genspark brings AI agents into everyday workflows, helping organizations automate complex work and move from AI experimentation to execution.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27601-genspark-azure</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Commercial Other Industries</category>
+      <category>Azure</category>
+      <category>Microsoft Foundry</category>
+      <category>Azure Cosmos DB</category>
+      <category>Microsoft 365</category>
+      <category>Microsoft Teams</category>
+      <category>Microsoft Copilot</category>
+      <category>Microsoft Marketplace</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27601_Genspark%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>St. Luke’s scales trusted AI, returning approximately 260 hours to security analysts each month</title>
       <link>https://www.microsoft.com/en/customers/story/27708-st-lukes-university-health-network-microsoft-defender</link>
       <description>The health network secures and governs AI agents, saves approximately 260 analyst hours a month with the Security Alert Triage Agent, and uses AI to improve patient outcomes.</description>
@@ -565,22 +582,6 @@
       <category>Microsoft Fabric</category>
       <category>Real-Time Intelligence</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27653_Ecopetrol%20SA%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Flagstar Bank brings hybrid AI and mobile banking to life with Microsoft Surface</title>
-      <link>https://www.microsoft.com/en/customers/story/27655-flagstar-bank-surface</link>
-      <description>With Microsoft Surface, Flagstar Bank powers local AI, faster setup, and better employee experiences across its unified Microsoft environment.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27655-flagstar-bank-surface</guid>
-      <pubDate>Mon, 16 Nov 2026 11:59:54 +0000</pubDate>
-      <category>Financial Services</category>
-      <category>Surface</category>
-      <category>Windows 11</category>
-      <category>Microsoft 365</category>
-      <category>Microsoft Intune</category>
-      <category>Windows Hello for Business</category>
-      <category>Microsoft Entra</category>
-      <category>Windows Autopilot</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27655_Flagstar%20Bank%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
