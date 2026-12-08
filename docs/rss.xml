@@ -288,20 +288,6 @@
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27645_Microsoft%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>Golden Gate Bridge modernizes for greater control and resilience with Azure Local</title>
-      <link>https://www.microsoft.com/en/customers/story/27707-golden-gate-bridge-highway-and-transportation-district-azure-local</link>
-      <description>Golden Gate Bridge district simplifies IT with Azure Local and saves over $300,000 annually in operating expenses.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27707-golden-gate-bridge-highway-and-transportation-district-azure-local</guid>
-      <pubDate>Thu, 19 Nov 2026 11:59:58 +0000</pubDate>
-      <category>Government</category>
-      <category>Azure Local</category>
-      <category>Azure Virtual Desktop</category>
-      <category>Azure Arc</category>
-      <category>Azure Update Manager</category>
-      <category>Azure Migrate</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27707_Golden%20Gate%20Bridge%20Highway%20and%20Transportation%20District%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
       <title> The Premier League secures AI-powered fan experiences with Microsoft Security 
 </title>
       <link>https://www.microsoft.com/en/customers/story/27709-premier-league-microsoft-defender</link>
@@ -488,7 +474,7 @@
       <link>https://www.microsoft.com/en/customers/story/27646-microsoft-azure</link>
       <description>Azure Networking uses digital workers to resolve incidents faster, cutting ticket resolution time in half and reducing manual toil by more than 78%.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27646-microsoft-azure</guid>
-      <pubDate>Thu, 19 Nov 2026 11:59:57 +0000</pubDate>
+      <pubDate>Thu, 19 Nov 2026 11:59:58 +0000</pubDate>
       <category>Telecommunications and Media</category>
       <category>Azure</category>
       <category>Microsoft Foundry</category>
@@ -582,6 +568,22 @@
       <category>Microsoft Fabric</category>
       <category>Real-Time Intelligence</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27653_Ecopetrol%20SA%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Flagstar Bank brings hybrid AI and mobile banking to life with Microsoft Surface</title>
+      <link>https://www.microsoft.com/en/customers/story/27655-flagstar-bank-surface</link>
+      <description>With Microsoft Surface, Flagstar Bank powers local AI, faster setup, and better employee experiences across its unified Microsoft environment.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27655-flagstar-bank-surface</guid>
+      <pubDate>Mon, 16 Nov 2026 11:59:54 +0000</pubDate>
+      <category>Financial Services</category>
+      <category>Surface</category>
+      <category>Windows 11</category>
+      <category>Microsoft 365</category>
+      <category>Microsoft Intune</category>
+      <category>Windows Hello for Business</category>
+      <category>Microsoft Entra</category>
+      <category>Windows Autopilot</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27655_Flagstar%20Bank%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
