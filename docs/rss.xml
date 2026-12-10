@@ -7,11 +7,21 @@
     <language>en</language>
     <atom:link rel="self" href="" type="application/rss+xml" />
     <item>
+      <title>KRUUSE moves to Microsoft Fabric and takes ownership of its trusted reporting</title>
+      <link>https://www.microsoft.com/en/customers/story/27831-jorgen-kruuse-microsoft-fabric</link>
+      <description>KRUUSE migrates from Azure Synapse to Microsoft Fabric with Columbus, keeping trusted KPIs while giving its BI team ownership of the platform.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27831-jorgen-kruuse-microsoft-fabric</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Industrials and Manufacturing</category>
+      <category>Microsoft Fabric</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27831_Jorgen%20Kruuse%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>University of Manchester scales equitable AI adoption with Microsoft 365 Copilot</title>
       <link>https://www.microsoft.com/en/customers/story/27805-university-of-manchester-microsoft-365-copilot</link>
       <description>The University of Manchester pairs Microsoft 365 Copilot with governance and skilling to expand equitable access to AI through responsible practices.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27805-university-of-manchester-microsoft-365-copilot</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 11:59:59 +0000</pubDate>
       <category>Education</category>
       <category>Microsoft 365 Copilot</category>
       <category>Microsoft 365</category>
@@ -33,6 +43,31 @@
       <category>GitHub Enterprise</category>
       <category>Microsoft Teams</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27772_Blizzard%20Entertainment%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Columbia Sportswear refactors systems 15x faster with modernized engineering</title>
+      <link>https://www.microsoft.com/en/customers/story/27712-columbia-sportswear-github-copilot</link>
+      <description>Columbia Sportswear modernizes its engineering practice with Microsoft to transform IT into a business engine.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27712-columbia-sportswear-github-copilot</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Retail and Consumer Goods</category>
+      <category>GitHub Copilot</category>
+      <category>Microsoft Foundry</category>
+      <category>Azure Logic Apps</category>
+      <category>Azure API Management</category>
+      <category>Azure Front Door</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27712_Columbia%20Sportswear%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Cognizant transforms agile delivery with an AI agent built in Microsoft 365 Copilot</title>
+      <link>https://www.microsoft.com/en/customers/story/27802-cognizant-microsoft-copilot-studio</link>
+      <description>Cognizant's agility accelerator agent turns delivery data into timely insights, actions, empowering project managers to focus on decision making in the Agentic AI era.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27802-cognizant-microsoft-copilot-studio</guid>
+      <pubDate>Thu, 10 Dec 2026 11:59:58 +0000</pubDate>
+      <category>Professional and Business Services</category>
+      <category>Microsoft Copilot Studio</category>
+      <category>Microsoft 365 Copilot</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27802_Cognizant%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
       <title> Microsoft transforms its cloud supply chain with Copilot Cowork and Dynamics 365 ERP </title>
@@ -538,52 +573,6 @@
       <category>GitHub Copilot</category>
       <category>Microsoft Copilot Studio</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27644_Rockwell%20Automation%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Provation boosts operations team incident resolution with Azure SRE Agent</title>
-      <link>https://www.microsoft.com/en/customers/story/27674-provation-software-azure</link>
-      <description>See how a healthcare software company uses Azure SRE Agent to investigate incidents in minutes and give engineering time back to its platform.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27674-provation-software-azure</guid>
-      <pubDate>Mon, 16 Nov 2026 11:59:56 +0000</pubDate>
-      <category>Healthcare</category>
-      <category>Azure</category>
-      <category>Azure DevOps</category>
-      <category>GitHub Copilot</category>
-      <category>Power Automate</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27674_Provation%20Software%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Omega 365 brings Azure OpenAI in Foundry Models to platform serving 300+ customers</title>
-      <link>https://www.microsoft.com/en/customers/story/27672-omega-365-azure-openai-in-foundry-models</link>
-      <description>Omega 365 embedded Azure OpenAI in Foundry Models into its platform, which serves 120,000 monthly active users.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27672-omega-365-azure-openai-in-foundry-models</guid>
-      <pubDate>Mon, 16 Nov 2026 11:59:55 +0000</pubDate>
-      <category>Professional and Business Services</category>
-      <category>Azure OpenAI in Foundry Models</category>
-      <category>Azure App Service</category>
-      <category>.NET</category>
-      <category>SQL Server</category>
-      <category>Azure Virtual Machines</category>
-      <category>Foundry Tools</category>
-      <category>Azure Vision in Foundry Tools</category>
-      <category>Azure Document Intelligence in Foundry Tools</category>
-      <category>Azure</category>
-      <category>Microsoft Defender for Cloud</category>
-      <category>Microsoft Sentinel</category>
-      <category>Azure Translator in Foundry Tools</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27672_Omega%20365%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Kyoto Prefecture utilizes Microsoft 365 Copilot AI agents to enhance local government</title>
-      <link>https://www.microsoft.com/en/customers/story/27683-kyoto-prefecture-microsoft-365-copilot</link>
-      <description>Scaling generative AI across Kyoto Prefecture with Microsoft 365 Copilot while developing and testing AI agents with Copilot Studio.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27683-kyoto-prefecture-microsoft-365-copilot</guid>
-      <pubDate>Tue, 01 Dec 2026 11:59:57 +0000</pubDate>
-      <category>Government</category>
-      <category>Microsoft 365 Copilot</category>
-      <category>Microsoft 365 E3</category>
-      <category>Microsoft 365 Copilot Chat</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27683_Kyoto%20Prefecture%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
