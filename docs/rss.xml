@@ -7,6 +7,34 @@
     <language>en</language>
     <atom:link rel="self" href="" type="application/rss+xml" />
     <item>
+      <title>University of Manchester scales equitable AI adoption with Microsoft 365 Copilot</title>
+      <link>https://www.microsoft.com/en/customers/story/27805-university-of-manchester-microsoft-365-copilot</link>
+      <description>The University of Manchester pairs Microsoft 365 Copilot with governance and skilling to expand equitable access to AI through responsible practices.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27805-university-of-manchester-microsoft-365-copilot</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Education</category>
+      <category>Microsoft 365 Copilot</category>
+      <category>Microsoft 365</category>
+      <category>Excel</category>
+      <category>Microsoft Copilot Studio</category>
+      <category>Microsoft Foundry</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27805_University%20of%20Manchester%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title> Blizzard brings native World of Warcraft gameplay to Windows ARM64 </title>
+      <link>https://www.microsoft.com/en/customers/story/27772-blizzard-entertainment-windows</link>
+      <description>Blizzard brings World of Warcraft to Windows ARM64, enabling native gameplay and smooth ongoing multi-architecture support.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27772-blizzard-entertainment-windows</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Software, Data and Platforms</category>
+      <category>Windows</category>
+      <category>Visual Studio</category>
+      <category>Visual Studio Code</category>
+      <category>GitHub Enterprise</category>
+      <category>Microsoft Teams</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27772_Blizzard%20Entertainment%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title> Microsoft transforms its cloud supply chain with Copilot Cowork and Dynamics 365 ERP </title>
       <link>https://www.microsoft.com/en/customers/story/27804-microsoft-dynamics-erp</link>
       <description>Microsoft uses Copilot Cowork and Dynamics 365 ERP to accelerate sourcing decisions, improve hardware reuse, and advance supply chain sustainability.</description>
@@ -556,34 +584,6 @@
       <category>Microsoft 365 E3</category>
       <category>Microsoft 365 Copilot Chat</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27683_Kyoto%20Prefecture%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Ecopetrol standardizes industrial data across 100+ energy assets with Azure IoT Operations and Microsoft Fabric</title>
-      <link>https://www.microsoft.com/en/customers/story/27653-ecopetrol-sa-iot-operations</link>
-      <description>Ecopetrol unifies industrial data from edge to cloud</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27653-ecopetrol-sa-iot-operations</guid>
-      <pubDate>Fri, 13 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Energy and Resources</category>
-      <category>IoT Operations</category>
-      <category>Microsoft Fabric</category>
-      <category>Real-Time Intelligence</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27653_Ecopetrol%20SA%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Flagstar Bank brings hybrid AI and mobile banking to life with Microsoft Surface</title>
-      <link>https://www.microsoft.com/en/customers/story/27655-flagstar-bank-surface</link>
-      <description>With Microsoft Surface, Flagstar Bank powers local AI, faster setup, and better employee experiences across its unified Microsoft environment.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27655-flagstar-bank-surface</guid>
-      <pubDate>Mon, 16 Nov 2026 11:59:54 +0000</pubDate>
-      <category>Financial Services</category>
-      <category>Surface</category>
-      <category>Windows 11</category>
-      <category>Microsoft 365</category>
-      <category>Microsoft Intune</category>
-      <category>Windows Hello for Business</category>
-      <category>Microsoft Entra</category>
-      <category>Windows Autopilot</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27655_Flagstar%20Bank%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
