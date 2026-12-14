@@ -53,6 +53,18 @@
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27831_Jorgen%20Kruuse%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
+      <title>How Microsoft delivers secure access at scale with Microsoft Entra Suite</title>
+      <link>https://www.microsoft.com/en/customers/story/27773-microsoft-microsoft-entra-id-governance</link>
+      <description>See how Microsoft, as customer zero, unified identity and network access with Microsoft Entra Suite to enforce least-privilege access at scale.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27773-microsoft-microsoft-entra-id-governance</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Software, Data and Platforms</category>
+      <category>Microsoft Entra ID Governance</category>
+      <category>Microsoft Entra Internet Access</category>
+      <category>Microsoft Entra Private Access</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27773_Microsoft%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>University of Manchester scales equitable AI adoption with Microsoft 365 Copilot</title>
       <link>https://www.microsoft.com/en/customers/story/27805-university-of-manchester-microsoft-365-copilot</link>
       <description>The University of Manchester pairs Microsoft 365 Copilot with governance and skilling to expand equitable access to AI through responsible practices.</description>
@@ -554,18 +566,6 @@
       <category>Azure AI Search</category>
       <category>SharePoint</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27675_ServiceNow%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title> Seconds matter: How AEMO uses Microsoft IQ to cut through the noise and keep Australia’s grid Secure </title>
-      <link>https://www.microsoft.com/en/customers/story/27668-australian-energy-market-operator-limited-microsoft-foundry</link>
-      <description>AEMO and Microsoft built an AI solution on Microsoft IQ in under 12 weeks, helping grid operators cut through alarms and make faster decisions.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27668-australian-energy-market-operator-limited-microsoft-foundry</guid>
-      <pubDate>Mon, 16 Nov 2026 11:59:58 +0000</pubDate>
-      <category>Energy and Resources</category>
-      <category>Microsoft Foundry</category>
-      <category>Foundry IQ</category>
-      <category>Azure OpenAI in Foundry Models</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27668_Australian%20Energy%20Market%20Operator%20Limited%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
