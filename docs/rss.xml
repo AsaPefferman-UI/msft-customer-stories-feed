@@ -7,6 +7,22 @@
     <language>en</language>
     <atom:link rel="self" href="" type="application/rss+xml" />
     <item>
+      <title> Calgary Drop-In Centre connects people to stable housing faster with Dynamics 365 and Microsoft Power Platform 
+</title>
+      <link>https://www.microsoft.com/en/customers/story/27761-calgary-dropin-rehab-centre-society-dynamics-365</link>
+      <description>The Calgary Drop-In Centre built a custom solution with Microsoft Dynamics 365 and Power Platform to help guests move out of homelessness.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27761-calgary-dropin-rehab-centre-society-dynamics-365</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Nonprofit and IGO</category>
+      <category>Dynamics 365</category>
+      <category>Microsoft Power Platform</category>
+      <category>Dynamics 365 Customer Service</category>
+      <category>Power BI</category>
+      <category>Dataverse</category>
+      <category>Microsoft Fabric</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27761_Calgary%20DropIn%20Rehab%20Centre%20Society%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>ECU Health is turning resource constraints into a catalyst for AI-powered transformation.</title>
       <link>https://www.microsoft.com/en/customers/story/27630-ecu-health-microsoft-fabric</link>
       <description>ECU Health uses Microsoft AI solutions to give teams time back, strengthen financial sustainability, and expand innovation across rural communities.</description>
@@ -57,7 +73,7 @@
       <link>https://www.microsoft.com/en/customers/story/27773-microsoft-microsoft-entra-id-governance</link>
       <description>See how Microsoft, as customer zero, unified identity and network access with Microsoft Entra Suite to enforce least-privilege access at scale.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27773-microsoft-microsoft-entra-id-governance</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Mon, 14 Dec 2026 11:59:59 +0000</pubDate>
       <category>Software, Data and Platforms</category>
       <category>Microsoft Entra ID Governance</category>
       <category>Microsoft Entra Internet Access</category>
@@ -93,6 +109,26 @@
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27772_Blizzard%20Entertainment%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
+      <title>Sciensus releases over 6 staff hours a day with Microsoft Azure AI</title>
+      <link>https://www.microsoft.com/en/customers/story/27820-sciensus-dynamics-365</link>
+      <description>Sciensus uses Azure AI to ease repetitive prescription transcription, releasing about 6.7 staff-hours daily.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27820-sciensus-dynamics-365</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Healthcare</category>
+      <category>Dynamics 365</category>
+      <category>Azure</category>
+      <category>Foundry Tools</category>
+      <category>Excel</category>
+      <category>Azure OpenAI in Foundry Models</category>
+      <category>Microsoft Copilot</category>
+      <category>Power Apps</category>
+      <category>Microsoft Copilot Studio</category>
+      <category>GitHub Copilot</category>
+      <category>Word</category>
+      <category>PowerPoint</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27820_Sciensus%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Columbia Sportswear refactors systems 15x faster with modernized engineering</title>
       <link>https://www.microsoft.com/en/customers/story/27712-columbia-sportswear-github-copilot</link>
       <description>Columbia Sportswear modernizes its engineering practice with Microsoft to transform IT into a business engine.</description>
@@ -107,7 +143,8 @@
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27712_Columbia%20Sportswear%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>Cognizant transforms agile delivery with an AI agent built in Microsoft 365 Copilot</title>
+      <title> Cognizant transforms agile delivery with an AI agent built in Microsoft 365 Copilot 
+</title>
       <link>https://www.microsoft.com/en/customers/story/27802-cognizant-microsoft-copilot-studio</link>
       <description>Cognizant's agility accelerator agent turns delivery data into timely insights, actions, empowering project managers to focus on decision making in the Agentic AI era.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27802-cognizant-microsoft-copilot-studio</guid>
@@ -538,34 +575,6 @@
       <category>Microsoft Foundry</category>
       <category>Microsoft Fabric</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27688_Replit%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>HPE moves from trusted AI answers to governed action with Azure</title>
-      <link>https://www.microsoft.com/en/customers/story/27658-hewlett-packard-enterprise-azure</link>
-      <description>HPE uses Azure and HPE-developed AgentOps technology to move from grounded AI answers to governed agents that support business processes.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27658-hewlett-packard-enterprise-azure</guid>
-      <pubDate>Mon, 16 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Industrials and Manufacturing</category>
-      <category>Azure</category>
-      <category>Microsoft Foundry</category>
-      <category>Foundry IQ</category>
-      <category>Microsoft Copilot Studio</category>
-      <category>Microsoft Entra ID</category>
-      <category>Azure Kubernetes Service</category>
-      <category>Microsoft Defender for Cloud</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27658_Hewlett%20Packard%20Enterprise%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title> ServiceNow extends the benefits of AI to its Microsoft 365 assets with Microsoft Copilot Studio </title>
-      <link>https://www.microsoft.com/en/customers/story/27675-servicenow-microsoft-copilot-studio</link>
-      <description>Multi-agent orchestration on Copilot Studio resulted in a 26% performance improvement versus a single agent</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27675-servicenow-microsoft-copilot-studio</guid>
-      <pubDate>Mon, 16 Nov 2026 11:59:59 +0000</pubDate>
-      <category>Software, Data and Platforms</category>
-      <category>Microsoft Copilot Studio</category>
-      <category>Azure AI Search</category>
-      <category>SharePoint</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27675_ServiceNow%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
