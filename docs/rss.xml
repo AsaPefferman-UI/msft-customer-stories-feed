@@ -110,6 +110,18 @@
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27831_Jorgen%20Kruuse%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
+      <title> Allied Telesis accelerates its AI-native transformation with Microsoft Copilot 
+</title>
+      <link>https://www.microsoft.com/en/customers/story/27824-allied-telesis-microsoft-365</link>
+      <description>Allied Telesis rolled out Microsoft Copilot to all Japan staff: 90%+ usage in six months, ~1,000 AI agents and change that goes beyond efficiency.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27824-allied-telesis-microsoft-365</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Professional and Business Services</category>
+      <category>Microsoft 365</category>
+      <category>Microsoft Copilot</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27824_Allied%20Telesis%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>How Microsoft delivers secure access at scale with Microsoft Entra Suite</title>
       <link>https://www.microsoft.com/en/customers/story/27773-microsoft-microsoft-entra-id-governance</link>
       <description>See how Microsoft, as customer zero, unified identity and network access with Microsoft Entra Suite to enforce least-privilege access at scale.</description>
@@ -184,6 +196,19 @@
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27712_Columbia%20Sportswear%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
+      <title> TP-Link Systems uses Microsoft security and AI to empower employees and earn customer trust </title>
+      <link>https://www.microsoft.com/en/customers/story/27797-tp-link-systems-inc-microsoft-defender-for-office-365</link>
+      <description>TP-Link Systems Inc. uses Microsoft Security and Microsoft Foundry to build a security-first foundation for employee AI and trusted AI experiences.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27797-tp-link-systems-inc-microsoft-defender-for-office-365</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Industrials and Manufacturing</category>
+      <category>Microsoft Defender for Office 365</category>
+      <category>Microsoft Entra</category>
+      <category>Microsoft Foundry</category>
+      <category>Microsoft 365 Copilot</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27797_TP%20Link%20Systems%20Inc%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title> Cognizant transforms agile delivery with an AI agent built in Microsoft 365 Copilot 
 </title>
       <link>https://www.microsoft.com/en/customers/story/27802-cognizant-microsoft-copilot-studio</link>
@@ -223,7 +248,7 @@
       <link>https://www.microsoft.com/en/customers/story/27790-zakher-marine-international-inc-microsoft-copilot</link>
       <description>ZMi Holdings powers its Ai Excellence Centre and EverydayAI with Microsoft Copilot</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27790-zakher-marine-international-inc-microsoft-copilot</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 11:59:59 +0000</pubDate>
       <category>Energy and Resources</category>
       <category>Microsoft Copilot</category>
       <category>Microsoft 365</category>
@@ -545,33 +570,6 @@
       <category>Microsoft Copilot</category>
       <category>Microsoft Marketplace</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27601_Genspark%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>St. Luke’s scales trusted AI, returning approximately 260 hours to security analysts each month</title>
-      <link>https://www.microsoft.com/en/customers/story/27708-st-lukes-university-health-network-microsoft-defender</link>
-      <description>The health network secures and governs AI agents, saves approximately 260 analyst hours a month with the Security Alert Triage Agent, and uses AI to improve patient outcomes.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27708-st-lukes-university-health-network-microsoft-defender</guid>
-      <pubDate>Tue, 17 Nov 2026 11:59:58 +0000</pubDate>
-      <category>Healthcare</category>
-      <category>Microsoft Defender</category>
-      <category>Microsoft 365 E5</category>
-      <category>Microsoft Purview</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27708_St%20Lukes%20University%20Health%20Network%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Columbia Sportswear modernizes its operations and resolves production issues faster</title>
-      <link>https://www.microsoft.com/en/customers/story/27690-columbia-sportswear-github-copilot</link>
-      <description>Columbia Sportswear uses AI and agents across the software lifecycle to turn more good ideas into reality.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27690-columbia-sportswear-github-copilot</guid>
-      <pubDate>Tue, 17 Nov 2026 11:59:57 +0000</pubDate>
-      <category>Retail and Consumer Goods</category>
-      <category>GitHub Copilot</category>
-      <category>Azure</category>
-      <category>Microsoft Foundry</category>
-      <category>Azure Functions</category>
-      <category>Foundry IQ</category>
-      <category>.NET</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27690_Columbia%20Sportswear%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
