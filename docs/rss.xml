@@ -7,6 +7,28 @@
     <language>en</language>
     <atom:link rel="self" href="" type="application/rss+xml" />
     <item>
+      <title>White &amp; Case turns firm-wide knowledge into a governed AI platform with Azure</title>
+      <link>https://www.microsoft.com/en/customers/story/27870-white-and-case-azure</link>
+      <description>White &amp; Case built Atlas on Azure, giving 7,500-plus people faster access to firm knowledge and a governed gateway connecting firm data and AI apps.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27870-white-and-case-azure</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Professional and Business Services</category>
+      <category>Azure</category>
+      <category>Azure OpenAI in Foundry Models</category>
+      <category>Microsoft Foundry</category>
+      <category>Foundry IQ</category>
+      <category>Azure Cosmos DB</category>
+      <category>Azure Blob Storage</category>
+      <category>Azure API Management</category>
+      <category>Azure App Service</category>
+      <category>Azure Key Vault</category>
+      <category>Azure Cache for Redis</category>
+      <category>Azure Monitor</category>
+      <category>Azure Databricks</category>
+      <category>Microsoft Entra ID</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27870_White%20and%20Case%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Alperia unifies group reporting on Microsoft Fabric and Power BI</title>
       <link>https://www.microsoft.com/en/customers/story/27857-alperia-spa-microsoft-fabric</link>
       <description>Alperia consolidates two legacy reporting platforms into one governed Microsoft Fabric and Power BI platform across the whole group.</description>
@@ -18,6 +40,19 @@
       <category>Power BI</category>
       <category>Power Automate</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27857_ALPERIA%20SPA%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Syndigo grounds agentic commerce in trusted product data with Microsoft Foundry</title>
+      <link>https://www.microsoft.com/en/customers/story/27847-syndigo-microsoft-365-e7</link>
+      <description>AI is the pickiest shopper. Syndigo uses Microsoft Foundry to help brands get product data ready for it.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27847-syndigo-microsoft-365-e7</guid>
+      <pubDate>Thu, 17 Dec 2026 11:59:59 +0000</pubDate>
+      <category>Software, Data and Platforms</category>
+      <category>Azure</category>
+      <category>Microsoft Foundry</category>
+      <category>GitHub Copilot</category>
+      <category>Microsoft Copilot</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27847_Syndigo%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>NICOLS cuts data processing from 12 hours to 1.5 hours with Microsoft Fabric</title>
@@ -115,7 +150,7 @@
       <link>https://www.microsoft.com/en/customers/story/27824-allied-telesis-microsoft-365</link>
       <description>Allied Telesis rolled out Microsoft Copilot to all Japan staff: 90%+ usage in six months, ~1,000 AI agents and change that goes beyond efficiency.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27824-allied-telesis-microsoft-365</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 11:59:58 +0000</pubDate>
       <category>Professional and Business Services</category>
       <category>Microsoft 365</category>
       <category>Microsoft Copilot</category>
@@ -541,35 +576,6 @@
       <category>Microsoft Foundry</category>
       <category>Azure</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27706_Sick%20AG%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Orkla Food Ingredients scales shared logistics with Dynamics 365 Supply Chain Management WMS and AI agents</title>
-      <link>https://www.microsoft.com/en/customers/story/27656-orkla-asa-dynamics-365-finance</link>
-      <description>Orkla Food Ingredients uses Dynamics 365 Supply Chain Management to share warehouse capacity across businesses, connecting new ones in minutes.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27656-orkla-asa-dynamics-365-finance</guid>
-      <pubDate>Tue, 17 Nov 2026 11:59:59 +0000</pubDate>
-      <category>Retail and Consumer Goods</category>
-      <category>Retail and Consumer Goods</category>
-      <category>Dynamics 365 Finance</category>
-      <category>Dynamics 365 Supply Chain Management</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27656_Orkla%20ASA%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title> How Genspark reached USD 250 million ARR by bringing Azure AI into the flow of work 
-</title>
-      <link>https://www.microsoft.com/en/customers/story/27601-genspark-azure</link>
-      <description>Genspark brings AI agents into everyday workflows, helping organizations automate complex work and move from AI experimentation to execution.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27601-genspark-azure</guid>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Commercial Other Industries</category>
-      <category>Azure</category>
-      <category>Microsoft Foundry</category>
-      <category>Azure Cosmos DB</category>
-      <category>Microsoft 365</category>
-      <category>Microsoft Teams</category>
-      <category>Microsoft Copilot</category>
-      <category>Microsoft Marketplace</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27601_Genspark%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
