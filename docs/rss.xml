@@ -7,6 +7,18 @@
     <language>en</language>
     <atom:link rel="self" href="" type="application/rss+xml" />
     <item>
+      <title>E-Comm 9-1-1 automates over 70% of manual reports with Microsoft Fabric and Power BI</title>
+      <link>https://www.microsoft.com/en/customers/story/27866-ecomm-911-microsoft-fabric</link>
+      <description>E-Comm 9-1-1 modernizes its ICECAPS analytics platform on Microsoft Fabric, automating over 70% of manual reports for public safety decisions.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27866-ecomm-911-microsoft-fabric</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Government</category>
+      <category>Microsoft Fabric</category>
+      <category>Azure</category>
+      <category>Power BI</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27866_EComm%20911%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>White &amp; Case turns firm-wide knowledge into a governed AI platform with Azure</title>
       <link>https://www.microsoft.com/en/customers/story/27870-white-and-case-azure</link>
       <description>White &amp; Case built Atlas on Azure, giving 7,500-plus people faster access to firm knowledge and a governed gateway connecting firm data and AI apps.</description>
@@ -87,7 +99,7 @@
       <link>https://www.microsoft.com/en/customers/story/27846-zeiss-azure</link>
       <description>ZEISS built an AI platform for quality inspection on Microsoft Azure that cuts inspection times and empowers non-expert users.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27846-zeiss-azure</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 11:59:59 +0000</pubDate>
       <category>Industrials and Manufacturing</category>
       <category>Azure</category>
       <category>Microsoft Foundry</category>
@@ -568,18 +580,6 @@
       <category>Microsoft Purview</category>
       <category>Azure</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27709_Premier%20League%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Educator-made agents on Azure OpenAI grow student confidence at The Cathedral College</title>
-      <link>https://www.microsoft.com/en/customers/story/27715-the-cathedral-college-azure-openai-in-foundry-models</link>
-      <description>Educators at The Cathedral College design AI agents on Azure OpenAI that guide students’ thinking instead of doing the thinking for them.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27715-the-cathedral-college-azure-openai-in-foundry-models</guid>
-      <pubDate>Wed, 18 Nov 2026 11:59:59 +0000</pubDate>
-      <category>Education</category>
-      <category>Azure OpenAI in Foundry Models</category>
-      <category>OneNote</category>
-      <category>Microsoft Copilot</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27715_The%20Cathedral%20College%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
