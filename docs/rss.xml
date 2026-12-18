@@ -7,16 +7,42 @@
     <language>en</language>
     <atom:link rel="self" href="" type="application/rss+xml" />
     <item>
+      <title>Grupo Arribada moves from day-old data to 30-minute updates with Microsoft Fabric</title>
+      <link>https://www.microsoft.com/en/customers/story/27879-grupo-arribada-microsoft-fabric</link>
+      <description>Grupo Arribada unifies data from 13 countries and empowers 300 daily users with 30-minute updates using Microsoft Fabric.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27879-grupo-arribada-microsoft-fabric</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Retail and Consumer Goods</category>
+      <category>Microsoft Fabric</category>
+      <category>Power BI</category>
+      <category>OneLake</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27879_Grupo%20Arribada%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>E-Comm 9-1-1 automates over 70% of manual reports with Microsoft Fabric and Power BI</title>
       <link>https://www.microsoft.com/en/customers/story/27866-ecomm-911-microsoft-fabric</link>
       <description>E-Comm 9-1-1 modernizes its ICECAPS analytics platform on Microsoft Fabric, automating over 70% of manual reports for public safety decisions.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27866-ecomm-911-microsoft-fabric</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 11:59:59 +0000</pubDate>
       <category>Government</category>
       <category>Microsoft Fabric</category>
       <category>Azure</category>
       <category>Power BI</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27866_EComm%20911%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Nature's Path cuts ETL time with Microsoft Fabric and Tiger Analytics</title>
+      <link>https://www.microsoft.com/en/customers/story/27873-natures-path-natural-food-microsoft-fabric</link>
+      <description>Nature's Path rebuilds its data estate on Microsoft Fabric, reporting roughly 50% faster ETL and 35-40% less integration development time.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27873-natures-path-natural-food-microsoft-fabric</guid>
+      <pubDate>Fri, 18 Dec 2026 11:59:58 +0000</pubDate>
+      <category>Retail and Consumer Goods</category>
+      <category>Microsoft Fabric</category>
+      <category>Power BI</category>
+      <category>OneLake</category>
+      <category>SQL Server</category>
+      <category>Azure Key Vault</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27873_NATURES%20PATH%20NATURAL%20FOOD%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>White &amp; Case turns firm-wide knowledge into a governed AI platform with Azure</title>
@@ -99,7 +125,7 @@
       <link>https://www.microsoft.com/en/customers/story/27846-zeiss-azure</link>
       <description>ZEISS built an AI platform for quality inspection on Microsoft Azure that cuts inspection times and empowers non-expert users.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27846-zeiss-azure</guid>
-      <pubDate>Fri, 18 Dec 2026 11:59:59 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 11:59:57 +0000</pubDate>
       <category>Industrials and Manufacturing</category>
       <category>Azure</category>
       <category>Microsoft Foundry</category>
@@ -548,38 +574,6 @@
       <category>Azure Blob Storage</category>
       <category>Azure AI Search</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27711_NMBS%20SNCB%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Microsoft accelerates customer support with an agent built on Copilot Studio</title>
-      <link>https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio</link>
-      <description>An agent built using the Copilot harness manages three times more cases autonomously</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio</guid>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Software, Data and Platforms</category>
-      <category>Microsoft Copilot Studio</category>
-      <category>Dynamics 365 Customer Service</category>
-      <category>Azure DevOps</category>
-      <category>Power Apps</category>
-      <category>Power Automate</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27645_Microsoft%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title> The Premier League secures AI-powered fan experiences with Microsoft Security 
-</title>
-      <link>https://www.microsoft.com/en/customers/story/27709-premier-league-microsoft-defender</link>
-      <description>The Premier League uses Microsoft Defender to secure AI fan experiences at global scale while its security team focuses on prevention.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27709-premier-league-microsoft-defender</guid>
-      <pubDate>Fri, 20 Nov 2026 11:59:59 +0000</pubDate>
-      <category>Telecommunications and Media</category>
-      <category>Microsoft Defender</category>
-      <category>Microsoft Foundry</category>
-      <category>Azure OpenAI in Foundry Models</category>
-      <category>Microsoft Defender for Cloud</category>
-      <category>Microsoft Sentinel</category>
-      <category>Microsoft Entra</category>
-      <category>Microsoft Purview</category>
-      <category>Azure</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27709_Premier%20League%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
