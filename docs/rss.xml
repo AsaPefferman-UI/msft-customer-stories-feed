@@ -83,6 +83,21 @@
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27852_Harbourfront%20Wealth%20Management%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
+      <title>ZEISS speeds up industrial quality inspection using AI built on Azure</title>
+      <link>https://www.microsoft.com/en/customers/story/27846-zeiss-azure</link>
+      <description>ZEISS built an AI platform for quality inspection on Microsoft Azure that cuts inspection times and empowers non-expert users.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27846-zeiss-azure</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Industrials and Manufacturing</category>
+      <category>Azure</category>
+      <category>Microsoft Foundry</category>
+      <category>Azure Storage</category>
+      <category>Azure Functions</category>
+      <category>Azure DevOps</category>
+      <category>Azure Application Gateway</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27846_ZEISS%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title> Calgary Drop-In Centre connects people to stable housing faster with Dynamics 365 and Microsoft Power Platform 
 </title>
       <link>https://www.microsoft.com/en/customers/story/27761-calgary-dropin-rehab-centre-society-dynamics-365</link>
@@ -565,17 +580,6 @@
       <category>OneNote</category>
       <category>Microsoft Copilot</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27715_The%20Cathedral%20College%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>SICK turns two weeks of product analysis into two minutes with Microsoft Foundry</title>
-      <link>https://www.microsoft.com/en/customers/story/27706-sick-ag-microsoft-foundry</link>
-      <description>SICK turns two weeks of product analysis into two minutes with Microsoft Foundry and Aras, helping engineers move quickly and reuse proven designs.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27706-sick-ag-microsoft-foundry</guid>
-      <pubDate>Tue, 17 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Industrials and Manufacturing</category>
-      <category>Microsoft Foundry</category>
-      <category>Azure</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27706_Sick%20AG%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
