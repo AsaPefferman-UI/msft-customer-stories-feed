@@ -7,6 +7,17 @@
     <language>en</language>
     <atom:link rel="self" href="" type="application/rss+xml" />
     <item>
+      <title>The Salvation Army NZFTS improves client relationships and housing outcomes with Azure OpenAI tool</title>
+      <link>https://www.microsoft.com/en/customers/story/27760-the-salvation-army-nz-azure-openai-in-foundry-models</link>
+      <description>The Salvation Army NZFTS social workers spend more time solving housing challenges and building client trust with Microsoft Teams and Azure OpenAI.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27760-the-salvation-army-nz-azure-openai-in-foundry-models</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Nonprofit and IGO</category>
+      <category>Azure OpenAI in Foundry Models</category>
+      <category>Microsoft Teams</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27760_The%20Salvation%20Army%20NZ%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>VCNA targets 25-40% less reporting effort with Microsoft Fabric</title>
       <link>https://www.microsoft.com/en/customers/story/27887-votorantim-cimentos-north-america-microsoft-fabric</link>
       <description>VCNA is building a governed Microsoft Fabric lakehouse, starting with HR analytics on SAP data, to end siloed reporting.</description>
@@ -51,6 +62,21 @@
       <category>Azure Document Intelligence in Foundry Tools</category>
       <category>Microsoft 365</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27880_Aegis%20Chemical%20Solutions%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Unity streamlines access to enterprise 3D work with Asset Manager on Azure</title>
+      <link>https://www.microsoft.com/en/customers/story/27882-unity-azure</link>
+      <description>Unity helps enterprises manage and scale complex 3D assets with highly secure, AI-assisted cloud tools built on Microsoft Azure.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27882-unity-azure</guid>
+      <pubDate>Tue, 22 Dec 2026 11:59:59 +0000</pubDate>
+      <category>Telecommunications and Media</category>
+      <category>Azure</category>
+      <category>Azure Kubernetes Service</category>
+      <category>Azure Database for PostgreSQL</category>
+      <category>Azure Front Door</category>
+      <category>Azure Web Application Firewall</category>
+      <category>Azure Vision in Foundry Tools</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27882_Unity%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>Grupo Arribada moves from day-old data to 30-minute updates with Microsoft Fabric</title>
@@ -104,6 +130,20 @@
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27869_The%20Vanguard%20Group%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
+      <title>uvex builds an AI-ready data foundation with Microsoft Fabric and Bechtle</title>
+      <link>https://www.microsoft.com/en/customers/story/27874-uvex-winter-holding-microsoft-fabric</link>
+      <description>uvex is migrating from an on-premises data warehouse to Microsoft Fabric with Bechtle, building the data foundation for Microsoft Foundry agents.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27874-uvex-winter-holding-microsoft-fabric</guid>
+      <pubDate>Mon, 21 Dec 2026 11:59:57 +0000</pubDate>
+      <category>Industrials and Manufacturing</category>
+      <category>Microsoft Fabric</category>
+      <category>Microsoft Purview</category>
+      <category>OneLake</category>
+      <category>Power BI</category>
+      <category>Microsoft Foundry</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27874_UVEX%20Winter%20Holding%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>White &amp; Case turns firm-wide knowledge into a governed AI platform with Azure</title>
       <link>https://www.microsoft.com/en/customers/story/27870-white-and-case-azure</link>
       <description>White &amp; Case built Atlas on Azure, giving 7,500-plus people faster access to firm knowledge and a governed gateway connecting firm data and AI apps.</description>
@@ -130,7 +170,7 @@
       <link>https://www.microsoft.com/en/customers/story/27856-simplex-inc-microsoft-entra</link>
       <description>Simplex, using multiple AI tools and agents in daily work, advances AI-driven development while visualizing AI usage and strengthening governance.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27856-simplex-inc-microsoft-entra</guid>
-      <pubDate>Mon, 21 Dec 2026 11:59:57 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 11:59:56 +0000</pubDate>
       <category>Professional and Business Services</category>
       <category>Microsoft Entra</category>
       <category>Microsoft Copilot</category>
@@ -143,7 +183,7 @@
       <link>https://www.microsoft.com/en/customers/story/27863-epam-systems-azure</link>
       <description>EPAM built AI-powered Proposal Factory using Azure to automate RFP review and creation, reducing processing time by 60%.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27863-epam-systems-azure</guid>
-      <pubDate>Mon, 21 Dec 2026 11:59:56 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 11:59:55 +0000</pubDate>
       <category>Professional and Business Services</category>
       <category>Azure</category>
       <category>Microsoft Fabric</category>
@@ -526,51 +566,6 @@
       <category>Government</category>
       <category>Microsoft Fabric</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27669_Veiligheidsregio%20Zo%20Brabant%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title> lululemon deploys 1,100 Windows 365 Cloud PCs in three days, accelerating growth </title>
-      <link>https://www.microsoft.com/en/customers/story/27763-lululemon-athletica-windows-365</link>
-      <description>lululemon scales secure computing across global markets with Windows 365 Cloud PCs and Microsoft Intune, helping accelerate company growth.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27763-lululemon-athletica-windows-365</guid>
-      <pubDate>Mon, 30 Nov 2026 11:59:59 +0000</pubDate>
-      <category>Retail and Consumer Goods</category>
-      <category>Windows 365</category>
-      <category>Microsoft Intune</category>
-      <category>Microsoft Copilot</category>
-      <category>Azure Virtual Desktop</category>
-      <category>Windows 365 Link</category>
-      <category>Microsoft Graph</category>
-      <category>Microsoft Intune Advanced Analytics</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27763_lululemon%20athletica%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>SIX rolls out Microsoft 365 Copilot to 4,500 users, with 93% active in 30 days</title>
-      <link>https://www.microsoft.com/en/customers/story/27770-six-microsoft-365-copilot</link>
-      <description>SIX brought Microsoft 365 Copilot to its workforce, with 93% of licensed users active within 30 days and clear security and governance rules.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27770-six-microsoft-365-copilot</guid>
-      <pubDate>Wed, 02 Dec 2026 11:59:59 +0000</pubDate>
-      <category>Financial Services</category>
-      <category>Microsoft 365 Copilot</category>
-      <category>Microsoft Teams</category>
-      <category>SharePoint</category>
-      <category>Microsoft 365</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27770_SIX%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Onventis unifies project delivery with Dynamics 365 Project Operations approval agent</title>
-      <link>https://www.microsoft.com/en/customers/story/27641-onvenits-dynamics-365-project-operations</link>
-      <description>Onventis unified five European teams on Dynamics 365 Project Operations and an AI approval agent to speed up time-entry approvals.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27641-onvenits-dynamics-365-project-operations</guid>
-      <pubDate>Mon, 30 Nov 2026 11:59:58 +0000</pubDate>
-      <category>Financial Services</category>
-      <category>Software, Data and Platforms</category>
-      <category>Dynamics 365 Project Operations</category>
-      <category>Dynamics 365 Sales</category>
-      <category>Microsoft Power Platform</category>
-      <category>Power Automate</category>
-      <category>Power BI</category>
-      <category>Microsoft Copilot Studio</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27641_Onvenits%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
