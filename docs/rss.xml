@@ -80,6 +80,24 @@
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27870_White%20and%20Case%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
+      <title>EPAM halves RFP response time with AI agents built on Microsoft</title>
+      <link>https://www.microsoft.com/en/customers/story/27863-epam-systems-azure</link>
+      <description>EPAM built AI-powered Proposal Factory using Azure to automate RFP review and creation, reducing processing time by 60%.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27863-epam-systems-azure</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Professional and Business Services</category>
+      <category>Azure</category>
+      <category>Microsoft Fabric</category>
+      <category>Microsoft Foundry</category>
+      <category>SharePoint</category>
+      <category>Microsoft Teams</category>
+      <category>Dynamics 365</category>
+      <category>PowerPoint</category>
+      <category>Word</category>
+      <category>Excel</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27863_EPAM%20Systems%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Alperia unifies group reporting on Microsoft Fabric and Power BI</title>
       <link>https://www.microsoft.com/en/customers/story/27857-alperia-spa-microsoft-fabric</link>
       <description>Alperia consolidates two legacy reporting platforms into one governed Microsoft Fabric and Power BI platform across the whole group.</description>
@@ -560,20 +578,6 @@
       <category>Microsoft Entra ID</category>
       <category>Azure Monitor</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27703_Bedford%20County%20Sheriffs%20Office%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Arcadis scales client delivery with Microsoft Copilot Studio and Power Platform</title>
-      <link>https://www.microsoft.com/en/customers/story/27724-arcadis-microsoft-power-platform</link>
-      <description>Arcadis employees have developed more than 1,000 agents with Copilot Studio.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27724-arcadis-microsoft-power-platform</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Professional and Business Services</category>
-      <category>Microsoft Power Platform</category>
-      <category>Dataverse</category>
-      <category>Microsoft Copilot Studio</category>
-      <category>Microsoft 365 Copilot Chat</category>
-      <category>Microsoft Foundry</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27724_Arcadis%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
