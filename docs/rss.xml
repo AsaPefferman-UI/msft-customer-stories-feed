@@ -7,11 +7,123 @@
     <language>en</language>
     <atom:link rel="self" href="" type="application/rss+xml" />
     <item>
+      <title>A.M. Castle shortens its financial close by 20% with Microsoft Fabric</title>
+      <link>https://www.microsoft.com/en/customers/story/27904-a-m-castle-and-company-microsoft-fabric</link>
+      <description>A.M. Castle and Collectiv unified general ledger data from three systems on Microsoft Fabric for consolidated financial reporting.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27904-a-m-castle-and-company-microsoft-fabric</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Retail and Consumer Goods</category>
+      <category>Microsoft Fabric</category>
+      <category>OneLake</category>
+      <category>Power BI</category>
+      <category>Dynamics 365 Finance</category>
+      <category>Dynamics 365 Supply Chain Management</category>
+      <category>Dynamics 365</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27904_A%20M%20Castle%20and%20Company%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Universidade Aberta spots at-risk students earlier with Microsoft Fabric</title>
+      <link>https://www.microsoft.com/en/customers/story/27915-universidade-aberta-microsoft-fabric</link>
+      <description>Universidade Aberta and BI4ALL built a Microsoft Fabric solution that predicts student dropout risk and guides earlier support.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27915-universidade-aberta-microsoft-fabric</guid>
+      <pubDate>Tue, 22 Dec 2026 11:59:59 +0000</pubDate>
+      <category>Education</category>
+      <category>Microsoft Fabric</category>
+      <category>Power BI</category>
+      <category>Microsoft Power Platform</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27915_Universidade%20Aberta%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Musashi unifies SAP and operational data on Microsoft Fabric for global analytics</title>
+      <link>https://www.microsoft.com/en/customers/story/27897-musashi-microsoft-fabric</link>
+      <description>Musashi replaces legacy on-premises analytics with a governed Microsoft Fabric lakehouse unifying SAP and operational data.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27897-musashi-microsoft-fabric</guid>
+      <pubDate>Tue, 22 Dec 2026 11:59:58 +0000</pubDate>
+      <category>Automotive, Mobility, and Transportation</category>
+      <category>Microsoft Fabric</category>
+      <category>OneLake</category>
+      <category>Power BI</category>
+      <category>Azure Data Lake Analytics</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27897_Musashi%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>PKV cuts Power BI model refresh to about one minute with a Microsoft Fabric warehouse</title>
+      <link>https://www.microsoft.com/en/customers/story/27895-pkv-microsoft-fabric</link>
+      <description>PKV and intecs built a central Microsoft Fabric warehouse and one shared semantic model, keeping reporting running through a mid-project failure.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27895-pkv-microsoft-fabric</guid>
+      <pubDate>Tue, 22 Dec 2026 11:59:57 +0000</pubDate>
+      <category>Energy and Resources</category>
+      <category>Microsoft Fabric</category>
+      <category>Power BI</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27895_PKV%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Helvetia unifies its data on Microsoft Fabric and OneLake, cutting manual data work</title>
+      <link>https://www.microsoft.com/en/customers/story/27877-helvetia-baloise-holding-ag-microsoft-fabric</link>
+      <description>Helvetia replaces a fragmented, manual data landscape with a governed Microsoft Fabric and OneLake foundation serving multiple business units.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27877-helvetia-baloise-holding-ag-microsoft-fabric</guid>
+      <pubDate>Tue, 22 Dec 2026 11:59:56 +0000</pubDate>
+      <category>Financial Services</category>
+      <category>Microsoft Fabric</category>
+      <category>OneLake</category>
+      <category>Power BI</category>
+      <category>Azure DevOps</category>
+      <category>Azure Key Vault</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27877_Helvetia%20Baloise%20Holding%20AG%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title> Sydney Zoo accelerates business insights and innovation with Microsoft Fabric </title>
+      <link>https://www.microsoft.com/en/customers/story/27892-sydney-zoo-sql-server</link>
+      <description>Sydney Zoo uses Microsoft Fabric to accelerate insights, build in-house data capability and create a foundation for innovation.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27892-sydney-zoo-sql-server</guid>
+      <pubDate>Tue, 22 Dec 2026 11:59:55 +0000</pubDate>
+      <category>Commercial Other Industries</category>
+      <category>SQL Server</category>
+      <category>Azure SQL Managed Instance</category>
+      <category>Azure Analysis Services</category>
+      <category>Power BI</category>
+      <category>Microsoft Fabric</category>
+      <category>Azure DevOps</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27892_Sydney%20Zoo%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Rush Presbyterian University turns research data into a shared service with Microsoft Fabric</title>
+      <link>https://www.microsoft.com/en/customers/story/27894-rush-presbyterian-university-microsoft-fabric</link>
+      <description>RUSH worked with Huron to build a governed Microsoft Fabric research platform that serves about 25 research projects a year from one data zone.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27894-rush-presbyterian-university-microsoft-fabric</guid>
+      <pubDate>Tue, 22 Dec 2026 11:59:54 +0000</pubDate>
+      <category>Healthcare</category>
+      <category>Microsoft Fabric</category>
+      <category>Azure Data Factory</category>
+      <category>Azure Data Lake Storage</category>
+      <category>Power BI</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27894_Rush%20Presbyterian%20University%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Almirall scales agentic procurement support with Microsoft Copilot Studio</title>
+      <link>https://www.microsoft.com/en/customers/story/27871-almirall-microsoft-copilot-studio</link>
+      <description>Almirall's ProcureGenie provides employees with 24/7 procurement support through Microsoft Copilot Studio and Microsoft Teams.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27871-almirall-microsoft-copilot-studio</guid>
+      <pubDate>Tue, 22 Dec 2026 11:59:53 +0000</pubDate>
+      <category>Healthcare</category>
+      <category>Microsoft Copilot Studio</category>
+      <category>Microsoft Power Platform</category>
+      <category>Power Automate</category>
+      <category>Power BI</category>
+      <category>Power Apps</category>
+      <category>Dataverse</category>
+      <category>Microsoft Teams</category>
+      <category>SharePoint</category>
+      <category>Microsoft 365</category>
+      <category>Microsoft Entra ID</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27871_Almirall%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>The Salvation Army NZFTS improves client relationships and housing outcomes with Azure OpenAI tool</title>
       <link>https://www.microsoft.com/en/customers/story/27760-the-salvation-army-nz-azure-openai-in-foundry-models</link>
       <description>The Salvation Army NZFTS social workers spend more time solving housing challenges and building client trust with Microsoft Teams and Azure OpenAI.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27760-the-salvation-army-nz-azure-openai-in-foundry-models</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 11:59:52 +0000</pubDate>
       <category>Nonprofit and IGO</category>
       <category>Azure OpenAI in Foundry Models</category>
       <category>Microsoft Teams</category>
@@ -68,7 +180,7 @@
       <link>https://www.microsoft.com/en/customers/story/27882-unity-azure</link>
       <description>Unity helps enterprises manage and scale complex 3D assets with highly secure, AI-assisted cloud tools built on Microsoft Azure.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27882-unity-azure</guid>
-      <pubDate>Tue, 22 Dec 2026 11:59:59 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 11:59:51 +0000</pubDate>
       <category>Telecommunications and Media</category>
       <category>Azure</category>
       <category>Azure Kubernetes Service</category>
@@ -270,7 +382,7 @@
       <link>https://www.microsoft.com/en/customers/story/27837-ventia-pty-limited-microsoft-power-platform</link>
       <description>VenGage provides leaders with national visibility of upcoming opportunities months in advance, transforming last-minute requests into proactive planning and coordinated visits.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27837-ventia-pty-limited-microsoft-power-platform</guid>
-      <pubDate>Tue, 22 Dec 2026 11:59:58 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 11:59:50 +0000</pubDate>
       <category>Professional and Business Services</category>
       <category>Microsoft Power Platform</category>
       <category> Power Apps Portals</category>
@@ -450,125 +562,6 @@
       <category>Microsoft Copilot Studio</category>
       <category>Microsoft 365 Copilot</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27802_Cognizant%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title> Microsoft transforms its cloud supply chain with Copilot Cowork and Dynamics 365 ERP </title>
-      <link>https://www.microsoft.com/en/customers/story/27804-microsoft-dynamics-erp</link>
-      <description>Microsoft uses Copilot Cowork and Dynamics 365 ERP to accelerate sourcing decisions, improve hardware reuse, and advance supply chain sustainability.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27804-microsoft-dynamics-erp</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Professional and Business Services</category>
-      <category>Dynamics ERP</category>
-      <category>Microsoft 365 Copilot</category>
-      <category>Dynamics 365</category>
-      <category>Excel</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27804_Microsoft%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>ADNOC uses Copilot to save up to 75,000 hours per month and power its expansion</title>
-      <link>https://www.microsoft.com/en/customers/story/27796-abu-dhabi-national-oil-company-microsoft-copilot</link>
-      <description>Energy firm ADNOC is using Microsoft Copilot to boost employee efficiency, hit daily production targets, and drive its rapid expansion.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27796-abu-dhabi-national-oil-company-microsoft-copilot</guid>
-      <pubDate>Thu, 03 Dec 2026 11:59:59 +0000</pubDate>
-      <category>Energy and Resources</category>
-      <category>Microsoft Copilot</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27796_Abu%20Dhabi%20National%20Oil%20Company%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title> ZMi Holdings powers its Ai Excellence Centre and EverydayAI with Microsoft Copilot </title>
-      <link>https://www.microsoft.com/en/customers/story/27790-zakher-marine-international-inc-microsoft-copilot</link>
-      <description>ZMi Holdings powers its Ai Excellence Centre and EverydayAI with Microsoft Copilot</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27790-zakher-marine-international-inc-microsoft-copilot</guid>
-      <pubDate>Fri, 04 Dec 2026 11:59:59 +0000</pubDate>
-      <category>Energy and Resources</category>
-      <category>Microsoft Copilot</category>
-      <category>Microsoft 365</category>
-      <category>Microsoft Viva Learning</category>
-      <category>Microsoft Viva Engage</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27790_Zakher%20Marine%20International%20Inc%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Lightbridge Academy modernizes data engineering on Microsoft Fabric</title>
-      <link>https://www.microsoft.com/en/customers/story/27791-lightbridge-academy-microsoft-fabric</link>
-      <description>Lightbridge Academy moved from fragmented ETL to an integrated governed data platform on Microsoft Fabric to help improve data driven operations.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27791-lightbridge-academy-microsoft-fabric</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Education</category>
-      <category>Microsoft Fabric</category>
-      <category>Power BI</category>
-      <category>Power BI Embedded</category>
-      <category>Microsoft Entra ID</category>
-      <category>Azure Storage</category>
-      <category>Azure Databricks</category>
-      <category>Azure Data Factory</category>
-      <category>Azure SQL Database</category>
-      <category>Microsoft Copilot</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27791_Lightbridge%20Academy%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>LTM scales trusted AI agents to unlock business value with Microsoft Copilot Studio</title>
-      <link>https://www.microsoft.com/en/customers/story/27781-ltm-microsoft-copilot-studio</link>
-      <description>LTM scales trusted agents across HR, sales, customer insight, and revenue operations to turn AI creation into measurable business value.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27781-ltm-microsoft-copilot-studio</guid>
-      <pubDate>Tue, 01 Dec 2026 11:59:59 +0000</pubDate>
-      <category>Professional and Business Services</category>
-      <category>Microsoft Copilot Studio</category>
-      <category>Agents</category>
-      <category>Microsoft 365 Copilot</category>
-      <category>Microsoft Power Platform</category>
-      <category>Dataverse</category>
-      <category>Power Automate</category>
-      <category>Power Apps</category>
-      <category>Power Pages</category>
-      <category>Power BI</category>
-      <category>Microsoft Teams</category>
-      <category>SharePoint</category>
-      <category>GitHub Copilot</category>
-      <category>Azure OpenAI in Foundry Models</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27781_LTM%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title> Bahnen Monheim cuts punctuality reporting time by 83% with Microsoft Fabric 
-</title>
-      <link>https://www.microsoft.com/en/customers/story/27782-bsm-bahnen-der-stadt-monheim-gmbh-microsoft-fabric</link>
-      <description>Bahnen der Stadt Monheim turns second-accurate bus data into daily punctuality insight with Microsoft Fabric and Power BI.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27782-bsm-bahnen-der-stadt-monheim-gmbh-microsoft-fabric</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Automotive, Mobility, and Transportation</category>
-      <category>Microsoft Fabric</category>
-      <category>Power BI</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27782_BSM%20Bahnen%20der%20Stadt%20Monheim%20GmbH%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Wordsmith AI moves to Azure to ship governed legal AI to enterprises</title>
-      <link>https://www.microsoft.com/en/customers/story/27749-wordsmith-ai-azure</link>
-      <description>Wordsmith AI rebuilds its legal AI platform on Microsoft Azure, grounding agents in Microsoft 365 context with enterprise-grade governance.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27749-wordsmith-ai-azure</guid>
-      <pubDate>Tue, 01 Dec 2026 11:59:58 +0000</pubDate>
-      <category>Professional and Business Services</category>
-      <category>Azure</category>
-      <category>Azure Container Apps</category>
-      <category>Azure Functions</category>
-      <category>Azure Cosmos DB</category>
-      <category>Microsoft Foundry</category>
-      <category>Azure OpenAI in Foundry Models</category>
-      <category>Microsoft 365</category>
-      <category>Word</category>
-      <category>Outlook</category>
-      <category>Microsoft Teams</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27749_Wordsmith%20AI%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Digital Platform for Attorneys replaces manual exports with Microsoft Fabric</title>
-      <link>https://www.microsoft.com/en/customers/story/27671-dpa-microsoft-fabric</link>
-      <description>DP-A replaces hand-built Excel exports with a greenfield Microsoft Fabric platform linking accounting, time registration and project data.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27671-dpa-microsoft-fabric</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Software, Data and Platforms</category>
-      <category>Microsoft Fabric</category>
-      <category>Azure DevOps</category>
-      <category>SharePoint</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27671_DPA%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
