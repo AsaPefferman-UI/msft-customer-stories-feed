@@ -7,6 +7,19 @@
     <language>en</language>
     <atom:link rel="self" href="" type="application/rss+xml" />
     <item>
+      <title> Munich Fire Department streamlines patient-transport intake with Microsoft Foundry </title>
+      <link>https://www.microsoft.com/en/customers/story/27907-munich-fire-department-microsoft-foundry</link>
+      <description>Munich’s fire department uses Microsoft Foundry to streamline planned patient-transport intake while keeping dispatch decisions with trained staff.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27907-munich-fire-department-microsoft-foundry</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Government</category>
+      <category>Microsoft Foundry</category>
+      <category>Azure Speech in Foundry Tools</category>
+      <category>Foundry IQ</category>
+      <category>Azure</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27907_Munich%20Fire%20Department%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>A.M. Castle shortens its financial close by 20% with Microsoft Fabric</title>
       <link>https://www.microsoft.com/en/customers/story/27904-a-m-castle-and-company-microsoft-fabric</link>
       <description>A.M. Castle and Collectiv unified general ledger data from three systems on Microsoft Fabric for consolidated financial reporting.</description>
@@ -550,18 +563,6 @@
       <category>Microsoft Foundry</category>
       <category>Microsoft 365 Copilot</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27797_TP%20Link%20Systems%20Inc%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title> Cognizant transforms agile delivery with an AI agent built in Microsoft 365 Copilot 
-</title>
-      <link>https://www.microsoft.com/en/customers/story/27802-cognizant-microsoft-copilot-studio</link>
-      <description>Cognizant's agility accelerator agent turns delivery data into timely insights, actions, empowering project managers to focus on decision making in the Agentic AI era.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27802-cognizant-microsoft-copilot-studio</guid>
-      <pubDate>Thu, 10 Dec 2026 11:59:58 +0000</pubDate>
-      <category>Professional and Business Services</category>
-      <category>Microsoft Copilot Studio</category>
-      <category>Microsoft 365 Copilot</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27802_Cognizant%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
