@@ -7,6 +7,18 @@
     <language>en</language>
     <atom:link rel="self" href="" type="application/rss+xml" />
     <item>
+      <title>Argon Medical Devices retires 4 legacy services and unifies data on Microsoft Fabric</title>
+      <link>https://www.microsoft.com/en/customers/story/27914-argon-medical-microsoft-fabric</link>
+      <description>Argon Medical Devices worked with UBTI to consolidate its analytics services into Microsoft Fabric, with complete CRM data and an AI-ready platform.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27914-argon-medical-microsoft-fabric</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Healthcare</category>
+      <category>Microsoft Fabric</category>
+      <category>Power BI</category>
+      <category>OneLake</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27914_Argon%20Medical%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title> Munich Fire Department streamlines patient-transport intake with Microsoft Foundry </title>
       <link>https://www.microsoft.com/en/customers/story/27907-munich-fire-department-microsoft-foundry</link>
       <description>Munich’s fire department uses Microsoft Foundry to streamline planned patient-transport intake while keeping dispatch decisions with trained staff.</description>
@@ -18,6 +30,39 @@
       <category>Foundry IQ</category>
       <category>Azure</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27907_Munich%20Fire%20Department%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Sparkasse connects people, channels, and customer insight with Dynamics 365</title>
+      <link>https://www.microsoft.com/en/customers/story/27859-sparkasse-bolzano-grp-dynamics-365</link>
+      <description>Sparkasse Group Italia uses Dynamics 365 to connect customer data and deliver more relevant, personalized banking journeys.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27859-sparkasse-bolzano-grp-dynamics-365</guid>
+      <pubDate>Thu, 24 Dec 2026 11:59:59 +0000</pubDate>
+      <category>Financial Services</category>
+      <category>Dynamics 365</category>
+      <category>Dynamics 365 Sales</category>
+      <category>Dynamics 365 Customer Insights</category>
+      <category>Dynamics 365 Customer Service</category>
+      <category>Microsoft 365 Copilot</category>
+      <category>Power BI</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27859_Sparkasse%20Bolzano%20Grp%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Zones reduces order-verification time 50% with Microsoft Foundry agents</title>
+      <link>https://www.microsoft.com/en/customers/story/27917-zones-microsoft-foundry</link>
+      <description>Zones uses Microsoft Foundry agents to cut order-verification time by 50% while keeping customer success managers in control.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27917-zones-microsoft-foundry</guid>
+      <pubDate>Thu, 24 Dec 2026 11:59:58 +0000</pubDate>
+      <category>Professional and Business Services</category>
+      <category>Microsoft Foundry</category>
+      <category>Azure OpenAI in Foundry Models</category>
+      <category>Azure Cosmos DB</category>
+      <category>Microsoft Copilot Studio</category>
+      <category>Azure SQL</category>
+      <category>Azure Service Bus</category>
+      <category>Azure</category>
+      <category>Dynamics 365</category>
+      <category>Power BI</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27917_Zones%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>A.M. Castle shortens its financial close by 20% with Microsoft Fabric</title>
@@ -516,53 +561,6 @@
       <category>GitHub Enterprise</category>
       <category>Microsoft Teams</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27772_Blizzard%20Entertainment%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Sciensus releases over 6 staff hours a day with Microsoft Azure AI</title>
-      <link>https://www.microsoft.com/en/customers/story/27820-sciensus-dynamics-365</link>
-      <description>Sciensus uses Azure AI to ease repetitive prescription transcription, releasing about 6.7 staff-hours daily.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27820-sciensus-dynamics-365</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Healthcare</category>
-      <category>Dynamics 365</category>
-      <category>Azure</category>
-      <category>Foundry Tools</category>
-      <category>Excel</category>
-      <category>Azure OpenAI in Foundry Models</category>
-      <category>Microsoft Copilot</category>
-      <category>Power Apps</category>
-      <category>Microsoft Copilot Studio</category>
-      <category>GitHub Copilot</category>
-      <category>Word</category>
-      <category>PowerPoint</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27820_Sciensus%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Columbia Sportswear refactors systems 15x faster with modernized engineering</title>
-      <link>https://www.microsoft.com/en/customers/story/27712-columbia-sportswear-github-copilot</link>
-      <description>Columbia Sportswear modernizes its engineering practice with Microsoft to transform IT into a business engine.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27712-columbia-sportswear-github-copilot</guid>
-      <pubDate>Fri, 11 Dec 2026 11:59:57 +0000</pubDate>
-      <category>Retail and Consumer Goods</category>
-      <category>GitHub Copilot</category>
-      <category>Microsoft Foundry</category>
-      <category>Azure Logic Apps</category>
-      <category>Azure API Management</category>
-      <category>Azure Front Door</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27712_Columbia%20Sportswear%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title> TP-Link Systems uses Microsoft security and AI to empower employees and earn customer trust </title>
-      <link>https://www.microsoft.com/en/customers/story/27797-tp-link-systems-inc-microsoft-defender-for-office-365</link>
-      <description>TP-Link Systems Inc. uses Microsoft Security and Microsoft Foundry to build a security-first foundation for employee AI and trusted AI experiences.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27797-tp-link-systems-inc-microsoft-defender-for-office-365</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Industrials and Manufacturing</category>
-      <category>Microsoft Defender for Office 365</category>
-      <category>Microsoft Entra</category>
-      <category>Microsoft Foundry</category>
-      <category>Microsoft 365 Copilot</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27797_TP%20Link%20Systems%20Inc%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
