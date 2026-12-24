@@ -7,11 +7,21 @@
     <language>en</language>
     <atom:link rel="self" href="" type="application/rss+xml" />
     <item>
+      <title>Wayve scales embodied AI for autonomous driving with Microsoft Azure and NVIDIA GPUs</title>
+      <link>https://www.microsoft.com/en/customers/story/27891-wayve-technologies-azure</link>
+      <description>Wayve scales autonomous driving foundation models with Azure and NVIDIA accelerated computing to help its AI generalize across roads and cities.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27891-wayve-technologies-azure</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Automotive, Mobility, and Transportation</category>
+      <category>Azure</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27891_Wayve%20Technologies%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Argon Medical Devices retires 4 legacy services and unifies data on Microsoft Fabric</title>
       <link>https://www.microsoft.com/en/customers/story/27914-argon-medical-microsoft-fabric</link>
       <description>Argon Medical Devices worked with UBTI to consolidate its analytics services into Microsoft Fabric, with complete CRM data and an AI-ready platform.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27914-argon-medical-microsoft-fabric</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 11:59:59 +0000</pubDate>
       <category>Healthcare</category>
       <category>Microsoft Fabric</category>
       <category>Power BI</category>
@@ -19,7 +29,8 @@
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27914_Argon%20Medical%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title> Munich Fire Department streamlines patient-transport intake with Microsoft Foundry </title>
+      <title> Munich Fire Department streamlines patient-transport intake with Microsoft Foundry 
+</title>
       <link>https://www.microsoft.com/en/customers/story/27907-munich-fire-department-microsoft-foundry</link>
       <description>Munich’s fire department uses Microsoft Foundry to streamline planned patient-transport intake while keeping dispatch decisions with trained staff.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27907-munich-fire-department-microsoft-foundry</guid>
@@ -36,7 +47,7 @@
       <link>https://www.microsoft.com/en/customers/story/27859-sparkasse-bolzano-grp-dynamics-365</link>
       <description>Sparkasse Group Italia uses Dynamics 365 to connect customer data and deliver more relevant, personalized banking journeys.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27859-sparkasse-bolzano-grp-dynamics-365</guid>
-      <pubDate>Thu, 24 Dec 2026 11:59:59 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 11:59:58 +0000</pubDate>
       <category>Financial Services</category>
       <category>Dynamics 365</category>
       <category>Dynamics 365 Sales</category>
@@ -51,7 +62,7 @@
       <link>https://www.microsoft.com/en/customers/story/27917-zones-microsoft-foundry</link>
       <description>Zones uses Microsoft Foundry agents to cut order-verification time by 50% while keeping customer success managers in control.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27917-zones-microsoft-foundry</guid>
-      <pubDate>Thu, 24 Dec 2026 11:59:58 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 11:59:57 +0000</pubDate>
       <category>Professional and Business Services</category>
       <category>Microsoft Foundry</category>
       <category>Azure OpenAI in Foundry Models</category>
@@ -547,20 +558,6 @@
       <category>Microsoft Copilot Studio</category>
       <category>Microsoft Foundry</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27805_University%20of%20Manchester%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title> Blizzard brings native World of Warcraft gameplay to Windows ARM64 </title>
-      <link>https://www.microsoft.com/en/customers/story/27772-blizzard-entertainment-windows</link>
-      <description>Blizzard brings World of Warcraft to Windows ARM64, enabling native gameplay and smooth ongoing multi-architecture support.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27772-blizzard-entertainment-windows</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Software, Data and Platforms</category>
-      <category>Windows</category>
-      <category>Visual Studio</category>
-      <category>Visual Studio Code</category>
-      <category>GitHub Enterprise</category>
-      <category>Microsoft Teams</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27772_Blizzard%20Entertainment%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
