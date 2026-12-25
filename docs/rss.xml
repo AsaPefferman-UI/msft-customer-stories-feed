@@ -7,6 +7,17 @@
     <language>en</language>
     <atom:link rel="self" href="" type="application/rss+xml" />
     <item>
+      <title>Henderson Brothers streamlines insurance service management with Microsoft Copilot Studio</title>
+      <link>https://www.microsoft.com/en/customers/story/27918-henderson-brothers-microsoft-fabric</link>
+      <description>With Copilot Studio and a governed data foundation, Henderson Brothers had its first AI agent working in approximately half a day.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27918-henderson-brothers-microsoft-fabric</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Professional and Business Services</category>
+      <category>Microsoft Fabric</category>
+      <category>Microsoft Copilot Studio</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27918_Henderson%20Brothers%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Wayve scales embodied AI for autonomous driving with Microsoft Azure and NVIDIA GPUs</title>
       <link>https://www.microsoft.com/en/customers/story/27891-wayve-technologies-azure</link>
       <description>Wayve scales autonomous driving foundation models with Azure and NVIDIA accelerated computing to help its AI generalize across roads and cities.</description>
@@ -544,20 +555,6 @@
       <category>Microsoft Entra Internet Access</category>
       <category>Microsoft Entra Private Access</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27773_Microsoft%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>University of Manchester scales equitable AI adoption with Microsoft 365 Copilot</title>
-      <link>https://www.microsoft.com/en/customers/story/27805-university-of-manchester-microsoft-365-copilot</link>
-      <description>The University of Manchester pairs Microsoft 365 Copilot with governance and skilling to expand equitable access to AI through responsible practices.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27805-university-of-manchester-microsoft-365-copilot</guid>
-      <pubDate>Thu, 10 Dec 2026 11:59:59 +0000</pubDate>
-      <category>Education</category>
-      <category>Microsoft 365 Copilot</category>
-      <category>Microsoft 365</category>
-      <category>Excel</category>
-      <category>Microsoft Copilot Studio</category>
-      <category>Microsoft Foundry</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27805_University%20of%20Manchester%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
