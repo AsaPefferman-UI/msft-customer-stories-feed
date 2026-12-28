@@ -18,6 +18,21 @@
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27918_Henderson%20Brothers%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
+      <title>Brandix accelerates AI adoption by unifying analytics on Fabric</title>
+      <link>https://www.microsoft.com/en/customers/story/27906-brandix-lanka-microsoft-fabric</link>
+      <description>Brandix unifies analytics on Microsoft Fabric, reducing costs, accelerating decisions, and driving organization-wide AI adoption.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27906-brandix-lanka-microsoft-fabric</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Industrials and Manufacturing</category>
+      <category>Microsoft Fabric</category>
+      <category>OneLake</category>
+      <category>Power BI</category>
+      <category>Microsoft Purview</category>
+      <category>Microsoft Entra ID</category>
+      <category>Microsoft Copilot</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27906_Brandix%20Lanka%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Wayve scales embodied AI for autonomous driving with Microsoft Azure and NVIDIA GPUs</title>
       <link>https://www.microsoft.com/en/customers/story/27891-wayve-technologies-azure</link>
       <description>Wayve scales autonomous driving foundation models with Azure and NVIDIA accelerated computing to help its AI generalize across roads and cities.</description>
@@ -543,18 +558,6 @@
       <category>Microsoft 365</category>
       <category>Microsoft Copilot</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27824_Allied%20Telesis%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>How Microsoft delivers secure access at scale with Microsoft Entra Suite</title>
-      <link>https://www.microsoft.com/en/customers/story/27773-microsoft-microsoft-entra-id-governance</link>
-      <description>See how Microsoft, as customer zero, unified identity and network access with Microsoft Entra Suite to enforce least-privilege access at scale.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27773-microsoft-microsoft-entra-id-governance</guid>
-      <pubDate>Mon, 14 Dec 2026 11:59:59 +0000</pubDate>
-      <category>Software, Data and Platforms</category>
-      <category>Microsoft Entra ID Governance</category>
-      <category>Microsoft Entra Internet Access</category>
-      <category>Microsoft Entra Private Access</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27773_Microsoft%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
