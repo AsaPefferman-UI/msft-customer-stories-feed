@@ -7,6 +7,30 @@
     <language>en</language>
     <atom:link rel="self" href="" type="application/rss+xml" />
     <item>
+      <title>Sunderland City Council identifies £1.2 million in funding with Microsoft Fabric</title>
+      <link>https://www.microsoft.com/en/customers/story/27911-sunderland-city-council-microsoft-fabric</link>
+      <description>Sunderland City Council use ANS Group &amp; Boldyn Networks to build a governed Microsoft Fabric data platform spanning Smart City, education and social care data.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27911-sunderland-city-council-microsoft-fabric</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Government</category>
+      <category>Microsoft Fabric</category>
+      <category>Power BI</category>
+      <category>Azure Synapse Analytics</category>
+      <category>OneLake</category>
+      <category>Microsoft Entra ID</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27911_Sunderland%20City%20Council%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Medline speeds shortage substitutions 50% with Microsoft Fabric and AI</title>
+      <link>https://www.microsoft.com/en/customers/story/27926-medline-microsoft-fabric</link>
+      <description>Medline uses Microsoft Fabric and AI to help health systems navigate shortages and move from supply disruption to informed action faster.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27926-medline-microsoft-fabric</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Industrials and Manufacturing</category>
+      <category>Microsoft Fabric</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27926_Medline%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Henderson Brothers streamlines insurance service management with Microsoft Copilot Studio</title>
       <link>https://www.microsoft.com/en/customers/story/27918-henderson-brothers-microsoft-fabric</link>
       <description>With Copilot Studio and a governed data foundation, Henderson Brothers had its first AI agent working in approximately half a day.</description>
@@ -22,7 +46,7 @@
       <link>https://www.microsoft.com/en/customers/story/27906-brandix-lanka-microsoft-fabric</link>
       <description>Brandix unifies analytics on Microsoft Fabric, reducing costs, accelerating decisions, and driving organization-wide AI adoption.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27906-brandix-lanka-microsoft-fabric</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 11:59:59 +0000</pubDate>
       <category>Industrials and Manufacturing</category>
       <category>Microsoft Fabric</category>
       <category>OneLake</category>
@@ -404,7 +428,7 @@
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27863_EPAM%20Systems%20Header%20Image" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>Alperia unifies group reporting on Microsoft Fabric and Power BI</title>
+      <title> Alperia unifies group reporting on Microsoft Fabric and Power BI </title>
       <link>https://www.microsoft.com/en/customers/story/27857-alperia-spa-microsoft-fabric</link>
       <description>Alperia consolidates two legacy reporting platforms into one governed Microsoft Fabric and Power BI platform across the whole group.</description>
       <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27857-alperia-spa-microsoft-fabric</guid>
@@ -536,28 +560,6 @@
       <category>Azure DevOps</category>
       <category>Microsoft Fabric</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27832_Leuze%20Electronic%20Deutschland%20GmbH%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>KRUUSE moves to Microsoft Fabric and takes ownership of its trusted reporting</title>
-      <link>https://www.microsoft.com/en/customers/story/27831-jorgen-kruuse-microsoft-fabric</link>
-      <description>KRUUSE migrates from Azure Synapse to Microsoft Fabric with Columbus, keeping trusted KPIs while giving its BI team ownership of the platform.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27831-jorgen-kruuse-microsoft-fabric</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Industrials and Manufacturing</category>
-      <category>Microsoft Fabric</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27831_Jorgen%20Kruuse%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title> Allied Telesis accelerates its AI-native transformation with Microsoft Copilot 
-</title>
-      <link>https://www.microsoft.com/en/customers/story/27824-allied-telesis-microsoft-365</link>
-      <description>Allied Telesis rolled out Microsoft Copilot to all Japan staff: 90%+ usage in six months, ~1,000 AI agents and change that goes beyond efficiency.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27824-allied-telesis-microsoft-365</guid>
-      <pubDate>Thu, 17 Dec 2026 11:59:58 +0000</pubDate>
-      <category>Professional and Business Services</category>
-      <category>Microsoft 365</category>
-      <category>Microsoft Copilot</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27824_Allied%20Telesis%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
