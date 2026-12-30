@@ -7,6 +7,22 @@
     <language>en</language>
     <atom:link rel="self" href="" type="application/rss+xml" />
     <item>
+      <title>G&amp;N Brands moves from daily to hourly data with Microsoft Fabric and AI labeling.</title>
+      <link>https://www.microsoft.com/en/customers/story/27896-g-and-n-brands-microsoft-fabric</link>
+      <description>G&amp;N Brands built its first cloud data platform on Microsoft Fabric with GOVms, moving to hourly data and classifying personal data with AI.</description>
+      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27896-g-and-n-brands-microsoft-fabric</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Retail and Consumer Goods</category>
+      <category>Microsoft Fabric</category>
+      <category>Power BI</category>
+      <category>Microsoft Foundry</category>
+      <category>Azure SQL Database</category>
+      <category>Azure DevOps</category>
+      <category>SQL Server</category>
+      <category>OneLake</category>
+      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27896_G%20and%20N%20Brands%20Header%20Image" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Sunderland City Council identifies £1.2 million in funding with Microsoft Fabric</title>
       <link>https://www.microsoft.com/en/customers/story/27911-sunderland-city-council-microsoft-fabric</link>
       <description>Sunderland City Council use ANS Group &amp; Boldyn Networks to build a governed Microsoft Fabric data platform spanning Smart City, education and social care data.</description>
@@ -546,20 +562,6 @@
       <category>Power BI</category>
       <category>Microsoft Fabric</category>
       <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27833_Suzuki%20Garphyttan%20AB%20Header%20Image" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Leuze digitizes reporting for operational shop floor management with Microsoft Fabric</title>
-      <link>https://www.microsoft.com/en/customers/story/27832-leuze-electronic-deutschland-gmbh-power-bi</link>
-      <description>Sensor specialist Leuze replaces manual Excel reports with a data lakehouse on Microsoft Fabric, saving 13 hours of manual work per week.</description>
-      <guid isPermaLink="true">https://www.microsoft.com/en/customers/story/27832-leuze-electronic-deutschland-gmbh-power-bi</guid>
-      <pubDate>Fri, 11 Dec 2026 11:59:58 +0000</pubDate>
-      <category>Industrials and Manufacturing</category>
-      <category>Power BI</category>
-      <category>Microsoft Entra ID</category>
-      <category>Azure Key Vault</category>
-      <category>Azure DevOps</category>
-      <category>Microsoft Fabric</category>
-      <enclosure url="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/27832_Leuze%20Electronic%20Deutschland%20GmbH%20Header%20Image" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
